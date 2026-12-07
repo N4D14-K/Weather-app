@@ -26,12 +26,12 @@
 <table>
   <tr>
     <td align="center" width="33%">
-      <img src="To.png" alt="Paint app screenshot"/><br />
-      <sub><b>🎨 Paint App</b></sub>
+      <img src="Pic.png" alt="Homepage"/><br />
+      <sub><b>Homepage</b></sub>
     </td>
     <td align="center" width="33%">
-      <img src="ToDoApp.png" alt="Task app screenshot"/><br />
-      <sub><b>✅ Task App</b></sub>
+      <img src="pic2.png" alt="Weather page"/><br />
+      <sub><b>Weather page</b></sub>
     </td>
   </tr>
 </table>
